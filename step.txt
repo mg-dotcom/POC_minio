@@ -1,0 +1,9 @@
+.\mc.exe alias set local http://localhost:9000  minioadmin tewtongmg555
+
+.\mc.exe alias set local http://localhost:9000 u7Gk9bQp2XsH1zRy 9vL3sTq8PzKm2RfH4bUc7YnQa1Xw2Zt
+
+TEST:
+
+.\mc.exe cp local/product-images/mr-raccoon.jpg ./mr-raccoon.jpg
+
+.\mc cp prod/product-images/mr-raccoon.jpg ./mr-raccoon.jpg
